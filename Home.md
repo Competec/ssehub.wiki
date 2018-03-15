@@ -1,0 +1,21 @@
+# Deploy
+
+Clone the repo (competec branch)
+
+```
+git clone -b competec git@github.com:Competec/ssehub.git
+```
+
+Build image
+
+```
+cd ssehub
+docker build -t ssehub .
+```
+
+Push docker image
+
+```
+docker tag ssehub:latest 426189372068.dkr.ecr.eu-central-1.amazonaws.com/sse-hub:latest
+docker push 426189372068.dkr.ecr.eu-central-1.amazonaws.com/sse-hub:latest
+```
