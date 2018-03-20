@@ -18,7 +18,7 @@ Login to docker using `docker login` command returned by executing:
 aws ecr get-login --no-include-email --region eu-central-1
 ```
 
-Push docker image
+Tag & push the docker image
 
 ```
 docker tag ssehub:latest 426189372068.dkr.ecr.eu-central-1.amazonaws.com/sse-hub:latest
