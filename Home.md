@@ -13,6 +13,11 @@ cd ssehub
 docker build -t ssehub .
 ```
 
+Login to docker using `docker login` command returned by executing:
+```
+aws ecr get-login --no-include-email --region eu-central-1
+```
+
 Push docker image
 
 ```
